@@ -5,7 +5,7 @@ import { PolaroidStoryCarousel } from "@/components/wedding-invitation";
 import { Route } from "@/routes/index";
 
 describe("Wedding landing page", () => {
-  it("renders Abel and Anshika wedding content without RSVP form or RSVP links", () => {
+  it("renders Anshika and Abel bride-side wedding content without RSVP form or RSVP links", () => {
     const LandingComponent = Route.options.component;
     expect(LandingComponent).toBeDefined();
     if (!LandingComponent) return;
@@ -14,7 +14,7 @@ describe("Wedding landing page", () => {
 
     // Envelope intro overlay with monogram crest & wedding audio element
     expect(screen.getByText(/TAP TO OPEN/i)).toBeInTheDocument();
-    expect(screen.getAllByAltText(/Abel and Anshika wedding crest/i).length).toBeGreaterThanOrEqual(
+    expect(screen.getAllByAltText(/Anshika and Abel wedding crest/i).length).toBeGreaterThanOrEqual(
       1,
     );
     const audioEl = document.querySelector("audio");
@@ -22,15 +22,13 @@ describe("Wedding landing page", () => {
     expect(audioEl?.getAttribute("src")).toBe("/audio/wedding-song.m4a");
 
     // Couple & blessings
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(/Abel.*with.*Anshika/i);
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(/Anshika.*with.*Abel/i);
     expect(screen.getAllByText(/GRACE OF GOD/i).length).toBeGreaterThanOrEqual(1);
 
-    // Families & elders (strictly from PDF 1)
+    // Families & elders (bride-side invitation)
+    expect(screen.getAllByText(/Mrs\. Sunita S\. Lal/i).length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText(/Mrs\. Savita/i).length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText(/Mr\. Amit Frank/i).length).toBeGreaterThanOrEqual(1);
-    expect(screen.getAllByText(/Mrs\. B\.K\. Frank/i).length).toBeGreaterThanOrEqual(1);
-    expect(screen.getAllByText(/Mrs\. Sunita/i).length).toBeGreaterThanOrEqual(1);
-    expect(screen.getAllByText(/Late Mr\. Sunil S\. Lal/i).length).toBeGreaterThanOrEqual(1);
 
     // Venues & Schedule
     expect(screen.getAllByText(/Christ Methodist Church, Bareilly/i).length).toBeGreaterThanOrEqual(
@@ -40,10 +38,13 @@ describe("Wedding landing page", () => {
     expect(screen.getAllByText(/4:00 PM/i).length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText(/6:00 PM/i).length).toBeGreaterThanOrEqual(1);
 
-    // Remembrance (strictly PDF 1)
-    expect(screen.getAllByText(/Late Mr\. R\.A\. Frank/i).length).toBeGreaterThanOrEqual(1);
-    expect(screen.queryByText(/Jeremiah 29:11/i)).not.toBeInTheDocument();
-    expect(screen.queryByText(/Late Mr\. Shyam Lal/i)).not.toBeInTheDocument();
+    // Remembrance & Bible verse (bride-side PDF page 2)
+    expect(screen.getByText(/Jeremiah 29:11/i)).toBeInTheDocument();
+    expect(screen.getByText(/Late Mr\. Shyam Lal/i)).toBeInTheDocument();
+    expect(screen.getByText(/Late Mrs\. Rani S\. Lal/i)).toBeInTheDocument();
+    expect(screen.getByText(/Late Mr\. Sunil Kumar S\. Lal/i)).toBeInTheDocument();
+    expect(screen.queryByText(/Late Mr\. R\.A\. Frank/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Mrs\. B\.K\. Frank/i)).not.toBeInTheDocument();
 
     // Removed sections should not appear
     expect(screen.queryByRole("heading", { name: /Our Story/i })).not.toBeInTheDocument();
@@ -62,7 +63,7 @@ describe("Wedding landing page", () => {
       .getAllByRole("link")
       .map((el) => el.getAttribute("href"))
       .filter((href) => href?.startsWith("tel:"));
-    expect(telLinks).toEqual(["tel:+916399629999", "tel:+919557384838"]);
+    expect(telLinks).toEqual(["tel:+918979242277"]);
   });
 
   it("reveals the countdown when the scratch card fallback button is clicked", () => {

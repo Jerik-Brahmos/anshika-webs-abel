@@ -17,9 +17,9 @@ import {
 } from "@/components/wedding-invitation";
 import { useSmoothScroll } from "@/hooks/use-smooth-scroll";
 
-const pageTitle = "Abel with Anshika · Wedding Invitation · 22 Dec 2026";
+const pageTitle = "Anshika with Abel · Wedding Invitation · 22 Dec 2026";
 const pageDescription =
-  "Join us by the grace of God to celebrate the Christian wedding of Abel and Anshika on Tuesday, December 22, 2026, in Bareilly.";
+  "Join us by the grace of God to celebrate the Christian wedding of Anshika and Abel on Tuesday, December 22, 2026, in Bareilly.";
 
 const churchMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
   "Christ Methodist Church, Bareilly",
@@ -92,7 +92,7 @@ function WeddingLandingPage() {
       <AmbientPetalsLayer />
       <AmbientAudioToggle isPlaying={musicPlaying} onToggle={() => setMusicPlaying((p) => !p)} />
 
-      <main aria-label="Abel and Anshika's Christian wedding invitation">
+      <main aria-label="Anshika and Abel's Christian wedding invitation">
         {/* SECTION 1: Hero, Scratch-to-Reveal Save the Date & Expandable Countdown */}
         <section
           className="relative isolate flex min-h-screen flex-col items-center justify-between overflow-hidden px-4 py-8 text-center select-none sm:py-10"
@@ -115,37 +115,35 @@ function WeddingLandingPage() {
           <div className="animate-hero-rise relative z-20 pt-1">
             <MonogramCrest className="h-28 w-28 sm:h-32 sm:w-32" />
             <p className="font-serif mx-auto mt-3 max-w-md text-xs italic leading-relaxed text-[var(--foreground)]/80 sm:text-sm">
-              &ldquo;God will provide what you need, in the perfect time, and you will have more
-              than enough to praise His name&rdquo;
-              <span className="-mt-5 mb-5 block text-right text-[var(--antique-gold)]">
-                — Joel 2:26
+              &ldquo;For I know the plans I have for you, declares the Lord, plans to prosper you
+              and not to harm you, plans to give you hope and a future&rdquo;
+              <span className="-mt-1 mb-4 block text-right text-[var(--antique-gold)]">
+                — Jeremiah 29:11
               </span>
-              
             </p>
-            <p className="font-serif mt-3 text-xs italic text-[var(--foreground)]/85 sm:text-sm">
-              In loving memory of Late Mr. R.A. Frank (Grandfather)
+            <p className="font-serif mt-2 text-xs italic text-[var(--foreground)]/85 sm:text-sm">
+              With the blessings of Almighty God,
             </p>
             <p className="font-sans mt-1 text-[0.65rem] font-medium tracking-[0.22em] text-[var(--primary)] sm:text-xs">
-              Mrs. Savita &amp; Mr. Amit Frank
+              Mrs. Sunita S. Lal
             </p>
           </div>
 
           {/* Center Couple Lockup + Scratch Card + Expandable Countdown */}
           <div className="animate-hero-rise relative z-20 my-auto flex w-full max-w-3xl flex-col items-center py-6">
             <p className="font-serif mb-2 max-w-md text-xs italic text-[var(--foreground)]/80 sm:text-sm">
-              Cordially request the honour of your presence at the Holy Matrimony of their beloved
-              son
+              Cordially request the pleasure of your presence at the wedding of her daughter
             </p>
             <h1 className="mt-2 flex flex-nowrap items-baseline justify-center gap-x-3.5 whitespace-nowrap px-4 text-[1.35rem] leading-[1.35] sm:gap-x-5 sm:text-[2rem] md:text-[2.4rem]">
-              <span className="font-couple-italic px-0.5 text-[var(--foreground)]">Abel</span>
+              <span className="font-couple-italic px-0.5 text-[var(--foreground)]">Anshika</span>
               <span className="font-couple-italic text-[1.05rem] text-[var(--gold)] sm:text-[1.5rem] md:text-[1.8rem]">
                 with
               </span>
-              <span className="font-couple-italic px-0.5 text-[var(--foreground)]">Anshika</span>
+              <span className="font-couple-italic px-0.5 text-[var(--foreground)]">Abel</span>
             </h1>
 
             <p className="font-serif mt-4 text-xs italic text-[var(--foreground)]/85 sm:text-sm">
-              (D/o Mrs. Sunita &amp; Late Mr. Sunil S. Lal)
+              (S/o Mrs. Savita &amp; Mr. Amit Frank)
             </p>
 
             <div className="mt-3 flex w-full flex-col items-center gap-2">
@@ -312,11 +310,16 @@ function WeddingLandingPage() {
           <div className="mx-auto flex max-w-md flex-col items-center">
             <div className="mb-8 flex flex-col items-center gap-2">
               <GoldOrnamentDivider variant="heart" />
-              <p className="font-script text-xl text-[var(--antique-gold)] sm:text-2xl">
-                With blessings from
+              <p className="font-serif text-xs italic leading-relaxed text-[var(--foreground)]/85 sm:text-sm">
+                With grateful hearts, we remember and cherish our beloved.
               </p>
-              <p className="font-serif text-xs italic text-[var(--foreground)]/85 sm:text-sm">
-                Mrs. B.K. Frank (Grandmother)
+              <div className="font-sans space-y-0.5 text-xs font-medium tracking-[0.14em] text-[var(--primary)] sm:text-sm">
+                <p>Late Mr. Shyam Lal</p>
+                <p>Late Mrs. Rani S. Lal</p>
+                <p>Late Mr. Sunil Kumar S. Lal</p>
+              </div>
+              <p className="font-serif mt-1 text-xs italic leading-relaxed text-[var(--foreground)]/80 sm:text-sm">
+                Their love, guidance and blessings continue to inspire us always.
               </p>
               <GoldOrnamentDivider variant="heart" />
             </div>
@@ -324,20 +327,16 @@ function WeddingLandingPage() {
             <p className="font-caps text-xs font-semibold tracking-[0.28em] text-[var(--antique-gold)]">
               RSVP
             </p>
-            <div className="mt-3 flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5">
+            <p className="font-sans mt-2 text-xs font-medium tracking-[0.16em] text-[var(--foreground)]/90 sm:text-sm">
+              Mrs. Sunita S. Lal
+            </p>
+            <div className="mt-2 flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5">
               <a
                 className="inline-flex items-center gap-1.5 text-sm font-medium tracking-wide text-[var(--primary)] transition-colors hover:text-[var(--deep-wine)] sm:text-base"
-                href="tel:+916399629999"
+                href="tel:+918979242277"
               >
                 <Phone aria-hidden="true" className="h-4 w-4 text-[var(--gold)]" />
-                <span>+91 6399629999</span>
-              </a>
-              <a
-                className="inline-flex items-center gap-1.5 text-sm font-medium tracking-wide text-[var(--primary)] transition-colors hover:text-[var(--deep-wine)] sm:text-base"
-                href="tel:+919557384838"
-              >
-                <Phone aria-hidden="true" className="h-4 w-4 text-[var(--gold)]" />
-                <span>+91 9557384838</span>
+                <span>+91 8979242277</span>
               </a>
             </div>
 

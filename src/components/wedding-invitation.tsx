@@ -69,7 +69,7 @@ export function MonogramCrest({ className = "h-28 w-28 sm:h-32 sm:w-32" }: { cla
   return (
     <div className={`relative inline-flex items-center justify-center select-none ${className}`}>
       <img
-        alt="Abel and Anshika A | A wedding crest — 22.12.2026"
+        alt="Anshika and Abel A | A wedding crest — 22.12.2026"
         className="pointer-events-none h-full w-full object-contain drop-shadow-[0_1px_2px_rgba(249,246,238,0.7)]"
         src="/images/monogram.png"
       />
@@ -142,7 +142,7 @@ export function EnvelopeIntroOverlay({
 
   return (
     <div
-      aria-label="Tap to open Abel and Anshika's wedding invitation"
+      aria-label="Tap to open Anshika and Abel's wedding invitation"
       className={`fixed inset-0 z-[100] flex cursor-pointer flex-col items-center justify-center bg-[#2D0816] transition-opacity duration-1000 ease-in-out select-none ${
         opening ? "pointer-events-none opacity-0" : "opacity-100"
       }`}
@@ -161,15 +161,25 @@ export function EnvelopeIntroOverlay({
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,rgba(255,245,247,0.03)_0%,rgba(16,3,8,0.45)_100%)]"
       />
 
+      <img
+        alt=""
+        aria-hidden="true"
+        className={`pointer-events-none absolute top-8 z-10 h-16 w-auto object-contain drop-shadow-[0_2px_6px_rgba(20,4,10,0.45)] transition-all duration-700 sm:top-10 sm:h-20 ${
+          opening ? "scale-105 opacity-0" : "scale-100 opacity-100"
+        }`}
+        src="/images/Cross.png"
+      />
+
       {/* Centered Gold Wreath Monogram (without date) */}
       <div
         className={`pointer-events-none relative z-10 flex flex-col items-center gap-6 px-6 text-center transition-all duration-700 ${
           opening ? "scale-105 opacity-0" : "scale-100 opacity-100"
         }`}
       >
+
         <div className="relative flex items-center justify-center">
           <img
-            alt="Abel and Anshika wedding crest"
+            alt="Anshika and Abel wedding crest"
             className="pointer-events-none h-36 w-auto object-contain drop-shadow-[0_4px_14px_rgba(20,4,10,0.4)] sm:h-44"
             src="/images/Monogram1.png"
           />
@@ -182,11 +192,11 @@ export function EnvelopeIntroOverlay({
         </div>
 
         <p className="flex flex-nowrap items-baseline justify-center gap-x-3.5 whitespace-nowrap text-[1.35rem] leading-[1.4] text-[#FAF6F0] drop-shadow-[0_2px_8px_rgba(20,6,10,0.45)] sm:gap-x-5 sm:text-[2.25rem]">
-          <span className="font-couple-italic">Abel</span>
+          <span className="font-couple-italic">Anshika</span>
           <span className="font-couple-italic text-[1.05rem] text-[#E4C998] sm:text-[1.75rem]">
             with
           </span>
-          <span className="font-couple-italic">Anshika</span>
+          <span className="font-couple-italic">Abel</span>
         </p>
 
         <span className="font-caps mt-2 animate-pulse rounded-full border border-white/35 bg-white/15 px-7 py-3 text-xs tracking-[0.3em] text-white shadow-lg backdrop-blur-md">
@@ -619,7 +629,7 @@ export function ExpandableCountdown({ revealed }: { revealed: boolean }) {
 const STORY_SLIDES = [
   {
     src: "/images/story-1.jpg",
-    alt: "Watercolor portrait of Abel and Anshika walking hand in hand along a rose-lined stone garden path",
+    alt: "Watercolor portrait of Anshika and Abel walking hand in hand along a rose-lined stone garden path",
     caption: "Walking together in grace, guided by faith",
     cropClass: "scale-100",
   },
@@ -959,7 +969,7 @@ export function VenueRouteMapCard({
 
         <a
           className="font-caps mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--primary)] px-7 py-2.5 text-[0.68rem] tracking-[0.2em] text-[var(--primary-foreground)] shadow-md transition-colors hover:bg-[var(--deep-wine)]"
-          download="Abel-and-Anshika-Wedding.ics"
+          download="Anshika-and-Abel-Wedding.ics"
           href={calendarHref}
         >
           <CalendarPlus aria-hidden="true" className="h-3.5 w-3.5" />
