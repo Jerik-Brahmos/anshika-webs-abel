@@ -111,54 +111,63 @@ function WeddingLandingPage() {
             className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(249,246,238,0.82)_0%,rgba(249,246,238,0.45)_52%,rgba(249,246,238,0.08)_100%)]"
           />
 
-          {/* Top Monogram & Parents */}
+          {/* Top Monogram & Bible Verse */}
           <div className="animate-hero-rise relative z-20 pt-1">
-            <MonogramCrest className="h-28 w-28 sm:h-32 sm:w-32" />
-            <p className="font-serif mx-auto mt-3 max-w-md text-xs italic leading-relaxed text-[var(--foreground)]/80 sm:text-sm">
+            <MonogramCrest className="h-24 w-24 sm:h-28 sm:w-28" />
+            <p className="font-serif mx-auto mt-2 max-w-md text-xs italic leading-relaxed text-[var(--foreground)]/80 sm:text-sm">
               &ldquo;For I know the plans I have for you, declares the Lord, plans to prosper you
               and not to harm you, plans to give you hope and a future&rdquo;
-              <span className="-mt-1 mb-4 block text-right text-[var(--antique-gold)]">
+              <span className="mt-1 block text-right text-[var(--antique-gold)]">
                 — Jeremiah 29:11
               </span>
             </p>
-            <p className="font-serif mt-2 text-xs italic text-[var(--foreground)]/85 sm:text-sm">
-              With the blessings of Almighty God,
-            </p>
-            <p className="font-sans mt-1 text-[0.65rem] font-medium tracking-[0.22em] text-[var(--primary)] sm:text-xs">
-              Mrs. Sunita S. Lal
-            </p>
           </div>
 
-          {/* Center Couple Lockup + Scratch Card + Expandable Countdown */}
-          <div className="animate-hero-rise relative z-20 my-auto flex w-full max-w-3xl flex-col items-center py-6">
-            <p className="font-serif mb-2 max-w-md text-xs italic text-[var(--foreground)]/80 sm:text-sm">
-              Cordially request the pleasure of your presence at the wedding of her daughter
-            </p>
-            <h1 className="mt-2 flex flex-nowrap items-baseline justify-center gap-x-3.5 whitespace-nowrap px-4 text-[1.35rem] leading-[1.35] sm:gap-x-5 sm:text-[2rem] md:text-[2.4rem]">
-              <span className="font-couple-italic px-0.5 text-[var(--foreground)]">Anshika</span>
-              <span className="font-couple-italic text-[1.05rem] text-[var(--gold)] sm:text-[1.5rem] md:text-[1.8rem]">
-                with
-              </span>
-              <span className="font-couple-italic px-0.5 text-[var(--foreground)]">Abel</span>
-            </h1>
+          {/* Center Arched Cathedral Invitation Card */}
+          <div className="animate-hero-rise relative z-20 my-auto w-full max-w-2xl py-4">
+            <div className="relative mx-auto flex flex-col items-center rounded-t-[110px] rounded-b-2xl border border-[var(--gold)]/50 bg-[var(--background)]/85 px-5 pt-10 pb-8 shadow-[0_20px_50px_rgba(45,8,22,0.12)] backdrop-blur-sm sm:rounded-t-[150px] sm:px-10 sm:pt-12 sm:pb-10">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-2.5 rounded-t-[102px] rounded-b-xl border border-[var(--gold)]/30 sm:inset-3 sm:rounded-t-[140px]"
+              />
 
-            <p className="font-serif mt-4 text-xs italic text-[var(--foreground)]/85 sm:text-sm">
-              (S/o Mrs. Savita &amp; Mr. Amit Frank)
-            </p>
-
-            <div className="mt-3 flex w-full flex-col items-center gap-2">
-              <GoldOrnamentDivider variant="heart" />
-              <p className="font-caps text-[0.65rem] font-medium tracking-[0.24em] text-[var(--foreground)] sm:text-xs">
-                which by the GRACE OF GOD will be solemnized on
+              <p className="font-serif text-xs italic text-[var(--foreground)]/85 sm:text-sm">
+                With the blessings of Almighty God,
               </p>
-              <GoldOrnamentDivider variant="heart" />
-            </div>
+              <p className="font-sans mt-1 text-[0.65rem] font-medium tracking-[0.22em] text-[var(--primary)] sm:text-xs">
+                Mrs. Sunita S. Lal
+              </p>
 
-            <div className="mt-6 w-full">
-              <ScratchRevealCard revealed={dateRevealed} onReveal={() => setDateRevealed(true)} />
-            </div>
+              <p className="font-serif mt-3 max-w-md text-xs italic text-[var(--foreground)]/80 sm:text-sm">
+                Cordially request the pleasure of your presence at the wedding of her daughter
+              </p>
 
-            <ExpandableCountdown revealed={dateRevealed} />
+              <h1 className="mt-2 flex flex-nowrap items-baseline justify-center gap-x-3.5 whitespace-nowrap px-4 text-[1.35rem] leading-[1.35] sm:gap-x-5 sm:text-[2rem] md:text-[2.4rem]">
+                <span className="font-couple-italic px-0.5 text-[var(--foreground)]">Anshika</span>
+                <span className="font-couple-italic text-[1.05rem] text-[var(--gold)] sm:text-[1.5rem] md:text-[1.8rem]">
+                  with
+                </span>
+                <span className="font-couple-italic px-0.5 text-[var(--foreground)]">Abel</span>
+              </h1>
+
+              <p className="font-serif mt-3 text-xs italic text-[var(--foreground)]/85 sm:text-sm">
+                (S/o Mrs. Savita &amp; Mr. Amit Frank)
+              </p>
+
+              <div className="mt-3 flex w-full flex-col items-center gap-2">
+                <GoldOrnamentDivider variant="heart" />
+                <p className="font-caps text-[0.65rem] font-medium tracking-[0.24em] text-[var(--foreground)] sm:text-xs">
+                  which by the GRACE OF GOD will be solemnized on
+                </p>
+                <GoldOrnamentDivider variant="heart" />
+              </div>
+
+              <div className="mt-5 w-full">
+                <ScratchRevealCard revealed={dateRevealed} onReveal={() => setDateRevealed(true)} />
+              </div>
+
+              <ExpandableCountdown revealed={dateRevealed} />
+            </div>
           </div>
 
           {/* Bottom Anchor */}
@@ -167,15 +176,14 @@ function WeddingLandingPage() {
           </div>
         </section>
 
-        {/* SECTION 2: Schedule of Events — Holy Matrimony */}
+        {/* SECTION 2: Schedule of Events — Split Editorial Spread */}
         <section
           aria-labelledby="wedding-heading"
-          className="relative isolate overflow-hidden bg-[var(--band-blush)]"
+          className="relative isolate overflow-hidden border-t border-[var(--gold)]/30 bg-gradient-to-b from-[var(--background)] via-[var(--band-blush)]/75 to-[var(--band-blush)] px-4 py-16 sm:py-24"
           id="schedule"
         >
-          {/* Top Cream/Ivory Header Band */}
-          <div className="relative bg-[var(--background)] px-4 pt-16 pb-10 text-center sm:pt-20 sm:pb-12">
-            <RevealOnScroll className="mx-auto max-w-2xl">
+          <div className="mx-auto max-w-5xl">
+            <RevealOnScroll className="text-center">
               <Calendar
                 aria-hidden="true"
                 className="mx-auto h-4 w-4 text-[var(--gold)]"
@@ -191,56 +199,66 @@ function WeddingLandingPage() {
               <p className="font-caps text-xs tracking-[0.26em] text-[var(--foreground)] sm:text-sm">
                 A Celebration of Love, Faith &amp; Forever
               </p>
-              <GoldOrnamentDivider className="mt-3" variant="fleuron" />
             </RevealOnScroll>
-          </div>
 
-          <TornPaperEdge fillColor="#f9f6ee" position="bottom" />
+            <div className="mt-12 grid items-center gap-8 md:grid-cols-2 md:gap-12">
+              {/* Left Column: Sanctuary Vignette */}
+              <RevealOnScroll className="flex justify-center">
+                <div className="relative flex w-full max-w-[320px] flex-col items-center rounded-t-[140px] rounded-b-2xl border border-[var(--gold)]/45 bg-[var(--background)]/90 px-6 py-10 text-center shadow-[0_14px_38px_rgba(92,16,32,0.08)]">
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-2.5 rounded-t-[130px] rounded-b-xl border border-[var(--gold)]/25"
+                  />
+                  <Cross
+                    aria-hidden="true"
+                    className="h-4 w-4 text-[var(--gold)]"
+                    strokeWidth={1.5}
+                  />
+                  <LineArtChurch className="my-4 h-28 w-28 sm:h-32 sm:w-32" />
+                  <p className="font-display text-3xl font-normal tracking-tight text-[var(--primary)] sm:text-4xl">
+                    Holy Matrimony
+                  </p>
+                  <GoldOrnamentDivider className="mt-3" variant="fleuron" />
+                </div>
+              </RevealOnScroll>
 
-          {/* Dusty Blush Band: Holy Matrimony */}
-          <div className="relative px-4 py-16 text-center sm:py-24">
-            <RevealOnScroll className="mx-auto flex max-w-xl flex-col items-center">
-              <Cross aria-hidden="true" className="h-4 w-4 text-[var(--gold)]" strokeWidth={1.5} />
-              <h3 className="font-sans mt-2 text-sm font-semibold tracking-[0.28em] text-[var(--foreground)] sm:text-base">
-                22nd December, 2026
-              </h3>
-              <GoldOrnamentDivider className="my-3" variant="diamond" />
+              {/* Right Column: Ceremony Details */}
+              <RevealOnScroll className="flex flex-col items-center text-center md:items-start md:text-left">
+                <span className="font-caps rounded-full border border-[var(--gold)]/45 bg-[var(--background)]/80 px-4 py-1 text-[0.65rem] tracking-[0.24em] text-[var(--antique-gold)]">
+                  The Ceremony
+                </span>
+                <h3 className="font-sans mt-4 text-base font-semibold tracking-[0.24em] text-[var(--foreground)] sm:text-lg">
+                  22nd December, 2026
+                </h3>
+                <p className="font-caps mt-2 text-sm font-semibold tracking-[0.24em] text-[var(--primary)] sm:text-base">
+                  — 4:00 PM —
+                </p>
 
-              <LineArtChurch className="my-2 h-24 w-24 sm:h-28 sm:w-28" />
+                <GoldOrnamentDivider className="my-5 md:mx-0" variant="diamond" />
 
-              <p className="font-display mt-2 text-4xl leading-none font-normal tracking-tight text-[var(--primary)] md:text-5xl">
-                Holy Matrimony
-              </p>
-              <GoldOrnamentDivider className="my-4" variant="fleuron" />
-
-              <p className="font-caps text-sm font-semibold tracking-[0.26em] text-[var(--foreground)] sm:text-base">
-                — 4:00 PM —
-              </p>
-
-              <p className="font-script mt-4 text-2xl text-[var(--antique-gold)]">Venue:</p>
-              <a
-                aria-label="Open Christ Methodist Church, Bareilly in Google Maps"
-                className="font-display mt-1 inline-flex items-center gap-1.5 text-xl font-semibold text-[var(--primary)] underline decoration-[var(--gold)]/65 underline-offset-4 transition-colors hover:text-[var(--deep-wine)] sm:text-2xl"
-                href={churchMapUrl}
-                rel="noreferrer"
-                target="_blank"
-              >
-                <MapPin aria-hidden="true" className="h-4 w-4 text-[var(--gold)]" />
-                <span>Christ Methodist Church, Bareilly</span>
-              </a>
-            </RevealOnScroll>
+                <p className="font-script text-2xl text-[var(--antique-gold)]">Venue:</p>
+                <a
+                  aria-label="Open Christ Methodist Church, Bareilly in Google Maps"
+                  className="font-display mt-1 inline-flex items-center gap-1.5 text-xl font-semibold text-[var(--primary)] underline decoration-[var(--gold)]/65 underline-offset-4 transition-colors hover:text-[var(--deep-wine)] sm:text-2xl"
+                  href={churchMapUrl}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  <MapPin aria-hidden="true" className="h-4 w-4 text-[var(--gold)]" />
+                  <span>Christ Methodist Church, Bareilly</span>
+                </a>
+              </RevealOnScroll>
+            </div>
           </div>
         </section>
 
-        {/* SECTION 3: The Reception (Torn-Paper Transition + Deckled Parchment Card) */}
+        {/* SECTION 3: The Reception — Medallion & Wide Parchment Plaque */}
         <section
           aria-labelledby="reception-heading"
-          className="relative isolate overflow-hidden bg-[#2b1019]"
+          className="relative isolate overflow-hidden border-t border-[var(--gold)]/35 bg-[#2b1019]"
           id="reception"
         >
-          <TornPaperEdge fillColor="#f2e2e5" position="bottom" />
-
-          <div className="relative isolate flex min-h-[75vh] items-center justify-center overflow-hidden px-4 py-20 sm:py-28">
+          <div className="relative isolate flex min-h-[70vh] items-center justify-center overflow-hidden px-4 py-20 sm:py-28">
             <img
               alt=""
               aria-hidden="true"
@@ -250,37 +268,39 @@ function WeddingLandingPage() {
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 -z-10 bg-[#240a12]/35"
+              className="pointer-events-none absolute inset-0 -z-10 bg-[#240a12]/45"
             />
 
-            <RevealOnScroll className="relative z-20 w-full max-w-[380px]">
-              <div className="deckled-card relative border border-[var(--gold)]/45 px-7 py-10 text-center sm:px-9 sm:py-12">
+            <RevealOnScroll className="relative z-20 w-full max-w-2xl">
+              <div className="relative flex flex-col items-center gap-6 rounded-2xl border border-[var(--gold)]/50 bg-[var(--background)]/95 px-7 py-10 text-center shadow-[0_24px_60px_rgba(16,3,8,0.45)] sm:flex-row sm:px-10 sm:py-10 sm:text-left">
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-3 border border-[var(--gold)]/45"
+                  className="pointer-events-none absolute inset-2.5 rounded-xl border border-[var(--gold)]/30"
                 />
 
-                <div className="relative z-10 flex flex-col items-center">
+                {/* Medallion Crest */}
+                <div className="relative z-10 flex shrink-0 items-center justify-center rounded-full border border-[var(--gold)]/55 bg-[#fdfbf7] p-5 shadow-md">
+                  <LineArtChampagneFlutes className="h-20 w-20" />
+                </div>
+
+                {/* Reception Details */}
+                <div className="relative z-10 flex flex-1 flex-col items-center sm:items-start">
                   <p className="font-sans text-xs font-semibold tracking-[0.26em] text-[var(--foreground)] sm:text-sm">
                     22nd December, 2026
                   </p>
-                  <GoldOrnamentDivider className="my-3" variant="diamond" />
-
-                  <LineArtChampagneFlutes className="my-2 h-20 w-20" />
-
                   <h2
                     className="font-display mt-1 text-4xl font-normal tracking-tight text-[var(--primary)] sm:text-5xl"
                     id="reception-heading"
                   >
                     Reception
                   </h2>
-                  <GoldOrnamentDivider className="my-3" variant="fleuron" />
-
-                  <p className="font-sans text-xs font-semibold tracking-[0.24em] text-[var(--foreground)] sm:text-sm">
+                  <p className="font-sans mt-2 text-xs font-semibold tracking-[0.24em] text-[var(--foreground)] sm:text-sm">
                     — 6:00 PM Onwards —
                   </p>
 
-                  <p className="font-caps mt-4 text-[0.65rem] tracking-[0.24em] text-[var(--antique-gold)]">
+                  <GoldOrnamentDivider className="my-3 sm:mx-0" variant="fleuron" />
+
+                  <p className="font-caps text-[0.65rem] tracking-[0.24em] text-[var(--antique-gold)]">
                     Venue:
                   </p>
                   <a
@@ -293,56 +313,59 @@ function WeddingLandingPage() {
                     <MapPin aria-hidden="true" className="h-4 w-4 text-[var(--gold)]" />
                     <span>Krishna Lawns, Bareilly</span>
                   </a>
-
-                  <GoldOrnamentDivider className="mt-5" variant="arrows" />
                 </div>
               </div>
             </RevealOnScroll>
           </div>
         </section>
 
-        {/* Bottom Footer: RSVP & Back to Top */}
+        {/* Bottom Footer: Diptych Memorial & RSVP + Back to Top */}
         <footer
           aria-label="RSVP contacts"
-          className="relative z-20 border-t border-[var(--gold)]/30 bg-[var(--background)] px-4 py-12 text-center sm:py-16"
+          className="relative z-20 border-t border-[var(--gold)]/30 bg-[var(--background)] px-4 py-14 text-center sm:py-16"
           id="rsvp"
         >
-          <div className="mx-auto flex max-w-md flex-col items-center">
-            <div className="mb-8 flex flex-col items-center gap-2">
-              <GoldOrnamentDivider variant="heart" />
-              <p className="font-serif text-xs italic leading-relaxed text-[var(--foreground)]/85 sm:text-sm">
-                With grateful hearts, we remember and cherish our beloved.
-              </p>
-              <div className="font-sans space-y-0.5 text-xs font-medium tracking-[0.14em] text-[var(--primary)] sm:text-sm">
-                <p>Late Mr. Shyam Lal</p>
-                <p>Late Mrs. Rani S. Lal</p>
-                <p>Late Mr. Sunil Kumar S. Lal</p>
+          <div className="mx-auto max-w-3xl">
+            <div className="grid gap-8 md:grid-cols-2 md:divide-x md:divide-[var(--gold)]/30">
+              {/* Left: Memorial Tribute */}
+              <div className="flex flex-col items-center justify-center gap-2 px-4">
+                <GoldOrnamentDivider variant="heart" />
+                <p className="font-serif text-xs italic leading-relaxed text-[var(--foreground)]/85 sm:text-sm">
+                  With grateful hearts, we remember and cherish our beloved.
+                </p>
+                <div className="font-sans space-y-0.5 text-xs font-medium tracking-[0.14em] text-[var(--primary)] sm:text-sm">
+                  <p>Late Mr. Shyam Lal</p>
+                  <p>Late Mrs. Rani S. Lal</p>
+                  <p>Late Mr. Sunil Kumar S. Lal</p>
+                </div>
+                <p className="font-serif mt-1 text-xs italic leading-relaxed text-[var(--foreground)]/80 sm:text-sm">
+                  Their love, guidance and blessings continue to inspire us always.
+                </p>
               </div>
-              <p className="font-serif mt-1 text-xs italic leading-relaxed text-[var(--foreground)]/80 sm:text-sm">
-                Their love, guidance and blessings continue to inspire us always.
-              </p>
-              <GoldOrnamentDivider variant="heart" />
-            </div>
 
-            <p className="font-caps text-xs font-semibold tracking-[0.28em] text-[var(--antique-gold)]">
-              RSVP
-            </p>
-            <p className="font-sans mt-2 text-xs font-medium tracking-[0.16em] text-[var(--foreground)]/90 sm:text-sm">
-              Mrs. Sunita S. Lal
-            </p>
-            <div className="mt-2 flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5">
-              <a
-                className="inline-flex items-center gap-1.5 text-sm font-medium tracking-wide text-[var(--primary)] transition-colors hover:text-[var(--deep-wine)] sm:text-base"
-                href="tel:+918979242277"
-              >
-                <Phone aria-hidden="true" className="h-4 w-4 text-[var(--gold)]" />
-                <span>+91 8979242277</span>
-              </a>
+              {/* Right: RSVP */}
+              <div className="flex flex-col items-center justify-center px-4">
+                <p className="font-caps text-xs font-semibold tracking-[0.28em] text-[var(--antique-gold)]">
+                  RSVP
+                </p>
+                <p className="font-sans mt-2 text-xs font-medium tracking-[0.16em] text-[var(--foreground)]/90 sm:text-sm">
+                  Mrs. Sunita S. Lal
+                </p>
+                <div className="mt-3 flex flex-wrap items-center justify-center">
+                  <a
+                    className="inline-flex items-center gap-2 rounded-full border border-[var(--gold)]/45 bg-[#fdfbf7] px-5 py-2 text-sm font-medium tracking-wide text-[var(--primary)] shadow-xs transition-all hover:-translate-y-0.5 hover:border-[var(--primary)] hover:text-[var(--deep-wine)] sm:text-base"
+                    href="tel:+918979242277"
+                  >
+                    <Phone aria-hidden="true" className="h-4 w-4 text-[var(--gold)]" />
+                    <span>+91 8979242277</span>
+                  </a>
+                </div>
+              </div>
             </div>
 
             <a
               aria-label="Scroll back to top"
-              className="font-caps mt-7 inline-flex items-center gap-2 rounded-full border border-[var(--gold)]/45 bg-[#fdfbf7] px-5 py-2 text-[0.62rem] tracking-[0.2em] text-[var(--antique-gold)] shadow-xs transition-all hover:-translate-y-0.5 hover:border-[var(--primary)] hover:text-[var(--primary)]"
+              className="font-caps mt-10 inline-flex items-center gap-2 rounded-full border border-[var(--gold)]/45 bg-[#fdfbf7] px-5 py-2 text-[0.62rem] tracking-[0.2em] text-[var(--antique-gold)] shadow-xs transition-all hover:-translate-y-0.5 hover:border-[var(--primary)] hover:text-[var(--primary)]"
               href="#hero"
               onClick={(e) => {
                 e.preventDefault();
