@@ -116,12 +116,12 @@ function WeddingLandingPage() {
             <div className="flex flex-col items-center text-center lg:col-span-7 lg:items-start lg:text-left">
               <MonogramCrest className="h-24 w-24 sm:h-28 sm:w-28" />
 
-              <blockquote className="mt-3 max-w-md border-l-2 border-[var(--gold)]/70 pl-4 text-left">
+              <blockquote className="mt-3 max-w-md text-center lg:self-center">
                 <p className="font-serif text-xs italic leading-relaxed text-[var(--foreground)]/80 sm:text-sm">
                   &ldquo;For I know the plans I have for you, declares the Lord, plans to prosper
                   you and not to harm you, plans to give you hope and a future&rdquo;
                 </p>
-                <footer className="font-serif mt-1 text-right text-xs italic text-[var(--antique-gold)]">
+                <footer className="font-serif mt-1 text-center text-xs italic text-[var(--antique-gold)]">
                   — Jeremiah 29:11
                 </footer>
               </blockquote>
@@ -212,8 +212,8 @@ function WeddingLandingPage() {
                 <div className="flex flex-col items-center text-center md:col-span-7 md:items-start md:text-left">
                   <div className="inline-flex items-center gap-2 text-[var(--antique-gold)]">
                     <Cross aria-hidden="true" className="h-4 w-4" strokeWidth={1.5} />
-                    <span className="font-caps text-[0.65rem] tracking-[0.24em]">
-                      22nd December, 2026
+                    <span className="font-sans text-xs font-medium tracking-[0.18em]">
+                      22nd December , 2026
                     </span>
                   </div>
                   <h3 className="font-display mt-2 text-4xl font-normal tracking-tight text-[var(--primary)] sm:text-5xl">
@@ -257,8 +257,8 @@ function WeddingLandingPage() {
                 </div>
 
                 <div className="flex flex-col items-center text-center md:col-span-7 md:items-start md:text-left">
-                  <span className="font-caps text-[0.65rem] tracking-[0.24em] text-[#E4C998]">
-                    22nd December, 2026
+                  <span className="font-sans text-xs font-medium tracking-[0.18em] text-[#E4C998]">
+                    22nd December , 2026
                   </span>
                   <h3
                     className="font-display mt-2 text-4xl font-normal tracking-tight text-[#FAF6F0] sm:text-5xl"

@@ -19,7 +19,7 @@ describe("Wedding landing page", () => {
     );
     const audioEl = document.querySelector("audio");
     expect(audioEl).not.toBeNull();
-    expect(audioEl?.getAttribute("src")).toBe("/audio/wedding-song.m4a");
+    expect(audioEl?.getAttribute("src")).toBe("/audio/wedding_2.mp4");
 
     // Couple & blessings
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(/Anshika.*with.*Abel/i);

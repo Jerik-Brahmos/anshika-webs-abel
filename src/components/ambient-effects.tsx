@@ -375,7 +375,7 @@ export function AmbientAudioToggle({
         onError={() => setUseFallbackSynth(true)}
         preload="auto"
         ref={audioRef}
-        src="/audio/wedding-song.m4a"
+        src="/audio/wedding_2.mp4"
       />
       <button
         aria-label={isPlaying ? "Mute music" : "Play music"}
