@@ -161,13 +161,21 @@ export function EnvelopeIntroOverlay({
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,rgba(255,245,247,0.03)_0%,rgba(16,3,8,0.45)_100%)]"
       />
 
-      <img
-        alt=""
+      <div
         aria-hidden="true"
-        className={`pointer-events-none absolute top-8 z-10 h-16 w-auto object-contain drop-shadow-[0_2px_6px_rgba(20,4,10,0.45)] transition-all duration-700 sm:top-10 sm:h-20 ${
+        className={`pointer-events-none absolute top-8 z-10 h-16 w-16 bg-[#C9A461] drop-shadow-[0_2px_6px_rgba(20,4,10,0.45)] transition-all duration-700 sm:top-10 sm:h-20 sm:w-20 ${
           opening ? "scale-105 opacity-0" : "scale-100 opacity-100"
         }`}
-        src="/images/Cross.png"
+        style={{
+          WebkitMaskImage: "url(/images/simple_cross.png)",
+          maskImage: "url(/images/simple_cross.png)",
+          WebkitMaskRepeat: "no-repeat",
+          maskRepeat: "no-repeat",
+          WebkitMaskPosition: "center",
+          maskPosition: "center",
+          WebkitMaskSize: "contain",
+          maskSize: "contain",
+        }}
       />
 
       {/* Centered Gold Wreath Monogram (without date) */}
